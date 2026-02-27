@@ -1,5 +1,5 @@
 from sqlalchemy.orm import Session
-from app.models.models import Team, Match, Score, MatchStatus
+from app.models import Team, Match, Score, MatchStatus
 from app.schemas.schemas import TeamCreate, TeamUpdate, MatchCreate, MatchUpdate, ScoreUpdate
 from typing import List, Optional
 from datetime import datetime
